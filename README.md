@@ -22,7 +22,7 @@ Designed to manage products, orders, and shopping workflows efficiently.
 
 🔹 **Language:** Java  
 🔹 **UI:** Swing  
-🔹 **Database:** MySQL / PostgreSQL  
+🔹 **Database:** MySQL   
 🔹 **Concepts:** OOP, CRUD, MVC  
 
 ---
